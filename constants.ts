@@ -1,0 +1,295 @@
+
+import type { Question, ResultCategory } from './types';
+
+export const QUIZ_QUESTIONS: Question[] = [
+  // Section 1: Visibility & Lead Flow
+  {
+    id: 'q1',
+    section: 'Visibility & Lead Flow',
+    text: 'How consistent are your new client inquiries week-to-week?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Very consistent', value: 0 },
+      { label: 'Somewhat consistent', value: 1 },
+      { label: 'Completely unpredictable', value: 2 },
+      { label: 'Noticeably declining', value: 3 },
+    ],
+    insightTip: 'Predictable lead flow is the foundation of sustainable growth.',
+  },
+  {
+    id: 'q2',
+    section: 'Visibility & Lead Flow',
+    text: 'Do you currently track where new clients come from?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes, clearly', value: 0 },
+      { label: 'Sort of—we guess', value: 2 },
+      { label: 'No', value: 3 },
+    ],
+    insightTip: 'If you don\'t know where clients come from, you can\'t get more of them on purpose.',
+  },
+  {
+    id: 'q3',
+    section: 'Visibility & Lead Flow',
+    text: 'How optimized is your Google Business Profile?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Fully optimized', value: 0 },
+      { label: 'Somewhat', value: 1 },
+      { label: 'Barely', value: 2 },
+      { label: 'Not at all', value: 3 },
+    ],
+    insightTip: 'Your Google profile is often the first impression a potential client has of your practice.',
+  },
+  {
+    id: 'q4',
+    section: 'Visibility & Lead Flow',
+    text: 'Do you generate new reviews automatically?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes', value: 0 },
+      { label: 'Sometimes', value: 2 },
+      { label: 'No', value: 3 },
+    ],
+    insightTip: 'Automated review generation builds trust and boosts local search rankings.',
+  },
+  // Section 2: Booking, Intake, & Onboarding
+  {
+    id: 'q5',
+    section: 'Booking, Intake, & Onboarding',
+    text: 'How often do clients express confusion with booking or intake?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Never', value: 0 },
+      { label: 'Occasionally', value: 1 },
+      { label: 'Frequently', value: 2 },
+      { label: 'Constantly', value: 3 },
+    ],
+    insightTip: 'A confusing booking process is a major source of lost revenue.',
+  },
+  {
+    id: 'q6',
+    section: 'Booking, Intake, & Onboarding',
+    text: 'How fast do you typically respond to new inquiries?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Instantly', value: 0 },
+      { label: 'Within an hour', value: 1 },
+      { label: 'Same day', value: 2 },
+      { label: '24+ hours', value: 3 },
+    ],
+    insightTip: 'Response speed is critical; leads often choose the first practice that replies.',
+  },
+  {
+    id: 'q7',
+    section: 'Booking, Intake, & Onboarding',
+    text: 'Do you have automated confirmations, reminders, and follow-ups?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes', value: 0 },
+      { label: 'Somewhat', value: 1 },
+      { label: 'No', value: 3 },
+    ],
+    insightTip: 'Automation eliminates no-shows and ensures clients feel cared for.',
+  },
+  {
+    id: 'q8',
+    section: 'Booking, Intake, & Onboarding',
+    text: 'Do cancellations frequently leave empty gaps in your schedule?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Rarely', value: 0 },
+      { label: 'Sometimes', value: 1 },
+      { label: 'Often', value: 3 },
+    ],
+    insightTip: 'An automated waitlist can turn last-minute cancellations into revenue.',
+  },
+  // Section 3: Retention & Repeat Visits
+  {
+    id: 'q9',
+    section: 'Retention & Repeat Visits',
+    text: 'What percentage of clients return for follow-up services?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Most', value: 0 },
+      { label: 'About half', value: 1 },
+      { label: 'Less than half', value: 2 },
+      { label: 'Unsure', value: 3 },
+    ],
+    insightTip: 'Improving retention is cheaper and more profitable than acquiring new clients.',
+  },
+  {
+    id: 'q10',
+    section: 'Retention & Repeat Visits',
+    text: 'Do you have an automated system that reactivates lapsed clients?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes', value: 0 },
+      { label: 'No', value: 3 },
+      { label: 'Not sure', value: 2 },
+    ],
+    insightTip: 'Reactivating a past client can cost 5-10x less than acquiring a new one.',
+  },
+  {
+    id: 'q11',
+    section: 'Retention & Repeat Visits',
+    text: 'Do you send automated birthday milestones or pet reminders?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes', value: 0 },
+      { label: 'Sometimes', value: 1 },
+      { label: 'No', value: 3 },
+    ],
+    insightTip: 'Personalized touches build loyalty and keep your practice top-of-mind.',
+  },
+  // Section 4: Admin Load & Team Communication
+  {
+    id: 'q12',
+    section: 'Admin Load & Team Communication',
+    text: 'How often are veterinarians interrupted by “quick questions”?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Rarely', value: 0 },
+      { label: 'A few times a day', value: 1 },
+      { label: 'Constantly', value: 2 },
+      { label: 'It’s a major time drain', value: 3 },
+    ],
+    insightTip: 'Constant interruptions are a leading cause of burnout and medical errors.',
+  },
+  {
+    id: 'q13',
+    section: 'Admin Load & Team Communication',
+    text: 'Time spent weekly on charting + case research:',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Less than 5 hours', value: 0 },
+      { label: '5–10 hours', value: 1 },
+      { label: '10–15 hours', value: 2 },
+      { label: '15+ hours', value: 3 },
+    ],
+    insightTip: 'AI-powered scribes and research tools can cut this time by over 50%.',
+  },
+  {
+    id: 'q14',
+    section: 'Admin Load & Team Communication',
+    text: 'Do you have a searchable internal knowledge hub for staff?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes', value: 0 },
+      { label: 'Partial', value: 2 },
+      { label: 'No', value: 3 },
+    ],
+    insightTip: 'A central knowledge hub reduces interruptions and empowers your team.',
+  },
+  {
+    id: 'q15',
+    section: 'Admin Load & Team Communication',
+    text: 'Do you have a clear, consistent training + onboarding system?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes', value: 0 },
+      { label: 'Somewhat', value: 2 },
+      { label: 'Not at all', value: 3 },
+    ],
+    insightTip: 'A streamlined onboarding process improves retention and reduces errors.',
+  },
+  // Section 5: Client Education & Outreach
+  {
+    id: 'q16',
+    section: 'Client Education & Outreach',
+    text: 'How consistent is your social, website, and educational content?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Very consistent', value: 0 },
+      { label: 'Sometimes', value: 1 },
+      { label: 'Rarely', value: 2 },
+      { label: 'Not consistent', value: 3 },
+    ],
+    insightTip: 'Consistent content builds your brand and establishes you as a trusted authority.',
+  },
+  {
+    id: 'q17',
+    section: 'Client Education & Outreach',
+    text: 'Do you have pre-written templates for common client questions?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes', value: 0 },
+      { label: 'Some', value: 1 },
+      { label: 'No', value: 3 },
+    ],
+    insightTip: 'Templates save hours and ensure clients receive consistent, accurate information.',
+  },
+  // Section 6: Reporting, KPIs & Data Visibility
+  {
+    id: 'q18',
+    section: 'Reporting, KPIs & Data Visibility',
+    text: 'How clear is your visibility into core metrics (leads, trends, revenue)?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Very clear', value: 0 },
+      { label: 'Somewhat', value: 1 },
+      { label: 'Not clear', value: 2 },
+      { label: 'No system', value: 3 },
+    ],
+    insightTip: 'You can\'t improve what you don\'t measure.',
+  },
+  {
+    id: 'q19',
+    section: 'Reporting, KPIs & Data Visibility',
+    text: 'Do you receive automated weekly or monthly performance summaries?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes', value: 0 },
+      { label: 'Sometimes', value: 2 },
+      { label: 'No', value: 3 },
+    ],
+    insightTip: 'Automated reports keep your finger on the pulse of the business without manual effort.',
+  },
+  {
+    id: 'q20',
+    section: 'Reporting, KPIs & Data Visibility',
+    text: 'Do you feel confident in what parts of your clinic are working vs. leaking revenue?',
+    type: 'multiple-choice',
+    options: [
+      { label: 'Yes', value: 0 },
+      { label: 'Somewhat', value: 1 },
+      { label: 'Not at all', value: 3 },
+    ],
+    insightTip: 'Data clarity turns guesswork into confident business decisions.',
+  },
+];
+
+export const RESULT_CATEGORIES: { [key: string]: ResultCategory } = {
+  burnout: {
+    id: 'burnout',
+    title: 'The Burnout Clinic',
+    scoreRange: [41, Infinity],
+    description: 'Staff fatigue and leadership overload are constant battles. Your team is stretched thin, leading to inefficiencies and potential dips in patient care quality and client experience.',
+    focusArea: 'Delegation, automation, and workflow redesign.',
+    tools: ['Staff knowledge base', 'Internal AI assistant', 'Automated FAQs', 'AI-powered phone systems'],
+  },
+  underOptimized: {
+    id: 'underOptimized',
+    title: 'The Under-Optimized Clinic',
+    scoreRange: [26, 40],
+    description: 'You provide solid medicine, but your systems are holding you back. Marketing, client communication, and technology are underutilized, leaving significant revenue on the table.',
+    focusArea: 'PMS optimization and client reactivation automation.',
+    tools: ['CRM automations', 'Automated SMS/email reminders', 'Google review triggers', 'Online scheduling tools'],
+  },
+  hiddenPotential: {
+    id: 'hiddenPotential',
+    title: 'The Hidden Potential Clinic',
+    scoreRange: [11, 25],
+    description: 'Your practice is running well, but you\'re missing major financial and operational upsides. Fine-tuning your existing systems with smart automation can unlock a new level of growth.',
+    focusArea: 'Analytics, KPI tracking, and automation refinement.',
+    tools: ['Business intelligence dashboard', 'Revenue optimization AI', 'SOP automation', 'Targeted marketing campaigns'],
+  },
+  futureReady: {
+    id: 'futureReady',
+    title: 'The Future-Ready Practice',
+    scoreRange: [0, 10],
+    description: "You're ahead of the curve and have modernized your practice effectively. Now it's time to scale your success and solidify your position as a market leader.",
+    focusArea: 'Mentorship automation and AI-assisted management systems.',
+    tools: ['Advanced analytics dashboards', 'Team AI training modules', 'Predictive staffing models', 'AI-driven inventory management'],
+  },
+};

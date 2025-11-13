@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-ag" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veterinary AI Readiness Quiz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --font-sans: 'Manrope', sans-serif;
+        --color-ivory: #FAF8F5;
+        --color-neutral: #EAE6E1;
+        --color-green-soft: #D9E8E2;
+        --color-green-medium: #6A8B7F;
+        --color-green-dark: #2F4F45;
+        --color-gold: #C9A97E;
+      }
+      body {
+        font-family: var(--font-sans);
+        background-color: var(--color-ivory);
+        background-image: radial-gradient(circle at 10% 10%, hsla(38, 40%, 90%, 0.5) 0%, transparent 50%),
+                          radial-gradient(circle at 85% 90%, hsla(150, 25%, 92%, 0.6) 0%, transparent 50%);
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.4);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      /* Custom slider track */
+      input[type=range]::-webkit-slider-runnable-track {
+        background: var(--color-neutral);
+      }
+      input[type=range]::-moz-range-track {
+        background: var(--color-neutral);
+      }
+      /* Custom slider thumb */
+      input[type=range]::-webkit-slider-thumb {
+        background: var(--color-green-medium);
+        border: 2px solid white;
+      }
+      input[type=range]::-moz-range-thumb {
+        background: var(--color-green-medium);
+        border: 2px solid white;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "jspdf": "https://aistudiocdn.com/jspdf@^3.0.3",
+    "html2canvas": "https://aistudiocdn.com/html2canvas@^1.4.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  </body>
+</html>
